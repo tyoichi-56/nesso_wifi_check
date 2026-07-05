@@ -1,8 +1,8 @@
 #include <WiFi.h>
 #include <M5Unified.h>
 
-const char* ssid     = "yopen-me";
-const char* password = "!koDAKgoLD200";
+const char* ssid     = "test";
+const char* password = "test";
 
 unsigned long lastUpdate = 0;
 const unsigned long intervalMs = 1000;
